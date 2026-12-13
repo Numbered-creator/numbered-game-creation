@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js'
+    data-cf-beacon='{"token": "68fa43bc913b473ab5a5883454bee54a"}'></script>
+  <title>Numbered: Play Free Online with No Ads!</title>
+  <link rel="shortcut icon" href="favicon.png" type="image">
+</head>
+
+<body id="theMain">
+  <div id="settings" style="display: none;">
+    <button onclick="hideSettings()" id="closeSettings">Close</button>
+    <p id="here">BGM (Background Music)</p>
+    <audio controls loop>
+      <source src="backgroundMusic.mp3" type="audio/mpeg">
+      This message is coming due to your browser not supporting this audio.
+    </audio>
+    <br>
+    <p>Themes</p>
+    <button onclick="changeToLightTheme()" id="btn4">Light Theme</button>
+    <button onclick="changetoDarkTheme()" id="btn5">Dark Theme</button>
+    <br><br>
+    <p>Quick Hint (Click "Show Hint" to see what it is.)</p>
+    <input value="Show Hint" onclick="showHint()" type="button" id="showHide">
+    <input value="Hide Hint" onclick="hideHint()" type="button" id="showHide">
+    <p style="visibility: hidden;" id="userTip">Binary search is a type of searching algorithm that constantly splits a
+      dataset in half to find a number. You can use this in the game to constantly split your dataset of numbers. </p>
+    <p id="darkMode1">Modes (Unlimited)</p>
+    <a href="#1to10btn" onclick="onetotenunHide()" id="btn1">Unlimited: Numbers 1-10 (4 attempts)</a>
+    <br><br>
+    <a href="#1to100btn" onclick="onetoonehundredunHide()" id="btn2">Unlimited: Numbers 1-100 (7 attempts)</a>
+    <br><br>
+    <a href="#1to1000btn" onclick="onetoonethousandunHide()" id="btn3">Unlimited: Numbers 1-1000 (10 attempts)</a>
+  </div>
+  <div id="intro" style="display: block;">
+    <button onclick="showSettings()" style="text-align: right;">Settings⚙️</button>
+    <h1 id="darkMode2">Numbered!</h1>
+    <p>Update: The other modes (1-10, 1-100, 1-1000) have been moved to the settings menu. This message will stay here
+      until 12/18/26. Thanks for playing!</p><br>
+    <a href="#dailybtn" onclick="dailyunHide()" id="btn4">NEW: Daily Number!</a>
+
+    <br><br><br>
+  </div>
+  <div id="1to10" style="display: none" class="cool">
+    <h3 id="1to10btn">Numbered: 1-10 (4 attempts)</h3>
+    <p id="guessSuggestions1">Guess suggestions will appear here; type to enter your guess.</p>
+    <input id="theMargin1" type="number">
+    <button onclick="enter1to10()" id="btn6">Enter</button>
+    <button onclick="resetAll()" id="btn7">Reset</button>
+  </div>
+  <div id="1to100" style="display: none" class="cool">
+    <h3 id="1to100btn">Numbered: 1-100 (7 attempts)</h3>
+    <p id="guessSuggestions2">Guess suggestions will appear here; type to enter your guess.</p>
+    <input id="theMargin2" type="number">
+    <button onclick="enter1to100()" id="btn8">Enter</button>
+    <button onclick="resetAll()" id="btn9">Reset</button>
+  </div>
+  <div id="1to1000" style="display: none" class="cool">
+    <h3 id="1to1000btn">Numbered: 1-1000 (10 attempts)</h3>
+    <p id="guessSuggestions3">Guess suggestions will appear here; type to enter your guess.</p>
+    <input id="theMargin3" type="number">
+    <button onclick="enter1to1000()" id="btn10">Enter</button>
+    <button onclick="resetAll()" id="btn11">Reset</button>
+
+  </div>
+  <div id="daily" style="display: none;" class="cool">
+    <h3 id="dailybtn">Numbered: Daily (Unlimited Attempts)</h3>
+    <p id="guessSuggestions4">Guess suggestions will appear here; type to enter your guess.</p>
+    <input id="theMargin4" type="number">
+    <button onclick="enterDaily()">Enter</button>
+    <a href="#here" onclick="showSettings()">Play Unlimited (this option will take you to settings)</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
